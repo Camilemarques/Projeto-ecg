@@ -1,5 +1,8 @@
 # Projeto Final EGC 21818: PPG de pulso vs ECG no WESAD
 
+Camile de Santis Marques (RA 24006992) e Luana Varela Vacari (RA 24000499).
+PUC-Campinas, Engenharia Biomédica, 2º semestre de 2026.
+
 ## Objetivo
 
 Aplicar filtro passa-banda e filtro wavelet ao PPG de pulso (Empatica E4) da
@@ -143,3 +146,10 @@ db4, sym4, coif3 e bior3.5 são indistinguíveis (diferença de Se em relação 
 e limiarização da banda cardíaca NÃO foram variados; o resultado diz que a escolha da família
 importa pouco neste desenho, não que a wavelet não funciona. p-valores descritivos, sem correção
 para múltiplas comparações. Para reproduzir: células dos passos 21 e 22 (precisa de PyWavelets).
+
+## Transparência
+
+O código deste repositório foi gerado com apoio de uma ferramenta de IA
+generativa (Claude) e deve constar na Declaração de Uso de Inteligência
+Artificial do relatório. O código só entra nos resultados depois de ser lido,
+executado e compreendido pela dupla.
