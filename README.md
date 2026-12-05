@@ -1,4 +1,4 @@
-# Projeto Final EGC 21818: PPG de pulso vs ECG no WESAD
+# Projeto Final EGC: PPG de pulso vs ECG no WESAD
 
 ## Objetivo
 
